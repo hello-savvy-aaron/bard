@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/big-pickle",
+  "permission": {
+    "bash": {
+      "*": "allow"
+    },
+    "read": "allow",
+    "edit": "allow",
+    "write": "allow"
+  },
+  "compaction": {
+    "enabled": true
+  },
+  "mcp": {}
+}

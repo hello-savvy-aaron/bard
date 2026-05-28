@@ -1,0 +1,15 @@
+.DS_Store
+scratch
+
+# Runtime state — changes every cycle, not source code
+data/issues.md
+data/logs/
+
+# Keep the data directory structure in git
+!data/.gitkeep
+!data/logs/.gitkeep
+
+# OpenCode local state
+.opencode/node_modules/
+.opencode/bun.lock
+.opencode/.DS_Store
